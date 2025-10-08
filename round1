@@ -1,0 +1,13 @@
+def daimond_pattern(n):
+    for i in range(1, n + 1):
+        spaces = " " * (n - i)
+        alphabets = " ".join(chr(65 + j) for j in range(i))
+        print(spaces + alphabets)
+
+    for i in range(n - 1, 0, -1):
+        spaces = " " * (n - i)
+        alphabets = " ".join(chr(65 + j) for j in range(i))
+        print(spaces + alphabets)
+
+number = int(input("Enter number : "))
+daimond_pattern(number)
